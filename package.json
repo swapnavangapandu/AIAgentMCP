@@ -1,0 +1,19 @@
+{
+  "name": "ai-agent-mcp",
+  "version": "1.0.0",
+  "description": "AI Agent MCP - Playwright Testing Project",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:debug": "playwright test --debug",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.40.0",
+    "@types/node": "^25.3.5"
+  }
+}
